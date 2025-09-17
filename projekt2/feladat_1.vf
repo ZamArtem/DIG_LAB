@@ -1,0 +1,64 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : feladat_1.vf
+// /___/   /\     Timestamp : 09/10/2025 09:47:18
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan3e -verilog D:/digit/G19/projekt2/feladat_1.vf -w D:/digit/G19/projekt2/feladat_1.sch
+//Design Name: feladat_1
+//Device: spartan3e
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module feladat_1(SW0, 
+                 SW1, 
+                 LED0, 
+                 LED1, 
+                 LED2, 
+                 LED3, 
+                 LED4, 
+                 LED5, 
+                 LED6);
+
+    input SW0;
+    input SW1;
+   output LED0;
+   output LED1;
+   output LED2;
+   output LED3;
+   output LED4;
+   output LED5;
+   output LED6;
+   
+   
+   XNOR2  XLXI_23 (.I0(SW1), 
+                  .I1(SW0), 
+                  .O(LED6));
+   XOR2  XLXI_24 (.I0(SW1), 
+                 .I1(SW0), 
+                 .O(LED5));
+   NOR2  XLXI_25 (.I0(SW1), 
+                 .I1(SW0), 
+                 .O(LED4));
+   AND2  XLXI_26 (.I0(SW1), 
+                 .I1(SW0), 
+                 .O(LED1));
+   INV  XLXI_27 (.I(SW0), 
+                .O(LED0));
+   NAND2  XLXI_28 (.I0(SW1), 
+                  .I1(SW0), 
+                  .O(LED2));
+   OR2  XLXI_29 (.I0(SW1), 
+                .I1(SW0), 
+                .O(LED3));
+endmodule

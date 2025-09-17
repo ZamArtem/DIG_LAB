@@ -1,0 +1,19 @@
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt1/feladat_1.xst" -ofn "D:/digit/G19/projekt1/feladat_1.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc pins.ucf -p xc3s250e-tq144-4 feladat_1.ngc feladat_1.ngd  
+map -intstyle ise -p xc3s250e-tq144-4 -cm area -ir off -pr off -c 100 -o feladat_1_map.ncd feladat_1.ngd feladat_1.pcf 
+par -w -intstyle ise -ol high -t 1 feladat_1_map.ncd feladat_1.ncd feladat_1.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml feladat_1.twx feladat_1.ncd -o feladat_1.twr feladat_1.pcf -ucf pins.ucf 
+bitgen -intstyle ise -f feladat_1.ut feladat_1.ncd 
+xst -intstyle ise -ifn "D:/digit/G19/projekt2/feladat_1.xst" -ofn "D:/digit/G19/projekt2/feladat_1.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc pins.ucf -p xc3s250e-tq144-4 feladat_1.ngc feladat_1.ngd  
+map -intstyle ise -p xc3s250e-tq144-4 -cm area -ir off -pr off -c 100 -o feladat_1_map.ncd feladat_1.ngd feladat_1.pcf 
+par -w -intstyle ise -ol high -t 1 feladat_1_map.ncd feladat_1.ncd feladat_1.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml feladat_1.twx feladat_1.ncd -o feladat_1.twr feladat_1.pcf -ucf pins.ucf 
+bitgen -intstyle ise -f feladat_1.ut feladat_1.ncd 

@@ -1,0 +1,16 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Wed Sep 17 09:33:38 2025
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "SW<1>" LOCATE = SITE "P95" LEVEL 1;
+COMP "LED<0>" LOCATE = SITE "P59" LEVEL 1;
+COMP "LED<1>" LOCATE = SITE "P58" LEVEL 1;
+COMP "LED<2>" LOCATE = SITE "P54" LEVEL 1;
+COMP "LED<3>" LOCATE = SITE "P53" LEVEL 1;
+COMP "LED<4>" LOCATE = SITE "P52" LEVEL 1;
+COMP "LED<5>" LOCATE = SITE "P51" LEVEL 1;
+COMP "LED<6>" LOCATE = SITE "P50" LEVEL 1;
+COMP "SW<0>" LOCATE = SITE "P101" LEVEL 1;
+SCHEMATIC END;
+

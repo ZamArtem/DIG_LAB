@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=D:\digit\G19\projekt2\feladat_1.ncd
+OUTFILE=D:\digit\G19\projekt2\feladat_1.bit
+FAMILY=Spartan3E
+PART=xc3s250e-4tq144
+WORKINGDIR=D:\digit\G19\projekt2
+LICENSE=WebPack
+USER_INFO=174212716_1777490381_0_735

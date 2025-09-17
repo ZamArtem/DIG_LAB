@@ -1,0 +1,24 @@
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc "C:/Users/student/Desktop/Gyakorlat-labor anyagok-20250917/LOGSYS_SP3E.ucf" -p xc3s250e-tq144-4 elso_verilog_codo.ngc elso_verilog_codo.ngd  
+map -intstyle ise -p xc3s250e-tq144-4 -cm area -ir off -pr off -c 100 -o elso_verilog_codo_map.ncd elso_verilog_codo.ngd elso_verilog_codo.pcf 
+par -w -intstyle ise -ol high -t 1 elso_verilog_codo_map.ncd elso_verilog_codo.ncd elso_verilog_codo.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml elso_verilog_codo.twx elso_verilog_codo.ncd -o elso_verilog_codo.twr elso_verilog_codo.pcf 
+bitgen -intstyle ise -f elso_verilog_codo.ut elso_verilog_codo.ncd 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc "C:/Users/student/Desktop/Gyakorlat-labor anyagok-20250917/LOGSYS_SP3E.ucf" -p xc3s250e-tq144-4 elso_verilog_codo.ngc elso_verilog_codo.ngd  
+map -intstyle ise -p xc3s250e-tq144-4 -cm area -ir off -pr off -c 100 -o elso_verilog_codo_map.ncd elso_verilog_codo.ngd elso_verilog_codo.pcf 
+par -w -intstyle ise -ol high -t 1 elso_verilog_codo_map.ncd elso_verilog_codo.ncd elso_verilog_codo.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml elso_verilog_codo.twx elso_verilog_codo.ncd -o elso_verilog_codo.twr elso_verilog_codo.pcf 
+bitgen -intstyle ise -f elso_verilog_codo.ut elso_verilog_codo.ncd 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc "C:/Users/student/Desktop/Gyakorlat-labor anyagok-20250917/LOGSYS_SP3E.ucf" -p xc3s250e-tq144-4 elso_verilog_codo.ngc elso_verilog_codo.ngd  
+xst -intstyle ise -ifn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.xst" -ofn "D:/digit/G19/projekt3/lab2/elso_verilog_codo.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc "C:/Users/student/Desktop/Gyakorlat-labor anyagok-20250917/LOGSYS_SP3E.ucf" -p xc3s250e-tq144-4 elso_verilog_codo.ngc elso_verilog_codo.ngd  
+map -intstyle ise -p xc3s250e-tq144-4 -cm area -ir off -pr off -c 100 -o elso_verilog_codo_map.ncd elso_verilog_codo.ngd elso_verilog_codo.pcf 
+par -w -intstyle ise -ol high -t 1 elso_verilog_codo_map.ncd elso_verilog_codo.ncd elso_verilog_codo.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml elso_verilog_codo.twx elso_verilog_codo.ncd -o elso_verilog_codo.twr elso_verilog_codo.pcf 
+bitgen -intstyle ise -f elso_verilog_codo.ut elso_verilog_codo.ncd 
